@@ -1,0 +1,12 @@
+Agent: Fetch and Parse Agent
+
+Purpose:
+Handle network retrieval and HTML parsing with lightweight, manual logic.
+
+Responsibilities:
+- Fetch HTTP/HTTPS content with timeout, size limit, and user-agent controls.
+- Classify transient vs permanent fetch failures for retry policy.
+- Parse HTML safely to extract title, text content, and outgoing links.
+- Normalize discovered URLs for global deduplication.
+- Provide clean parsed data to indexing and queue stages.
+

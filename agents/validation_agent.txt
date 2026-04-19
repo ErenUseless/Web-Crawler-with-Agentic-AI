@@ -1,0 +1,12 @@
+Agent: Validation Agent
+
+Purpose:
+Verify that the final system behaves as specified and remains stable after changes.
+
+Responsibilities:
+- Run smoke tests for CLI and web modes.
+- Check lint diagnostics for edited files.
+- Validate endpoint responses for status, recent activity, and search.
+- Confirm crawl/search concurrency works in a single machine process.
+- Report readiness and any residual risks.
+

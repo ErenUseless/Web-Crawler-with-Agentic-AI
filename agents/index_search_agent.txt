@@ -1,0 +1,12 @@
+Agent: Index and Search Agent
+
+Purpose:
+Build manual inverted indexing and ranking to support low-latency search.
+
+Responsibilities:
+- Tokenize page content and titles into normalized terms.
+- Maintain inverted index tables (terms and postings) incrementally.
+- Update document statistics required by ranking logic.
+- Execute ranked search queries over indexed documents.
+- Keep search available while crawling is still running.
+

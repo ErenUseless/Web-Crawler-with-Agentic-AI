@@ -1,0 +1,12 @@
+Agent: Web UI Agent
+
+Purpose:
+Provide a minimal browser interface for controlling crawl operations and searching.
+
+Responsibilities:
+- Render UI for entering origin URL and crawl depth.
+- Start and stop scanning from web actions.
+- Display live crawl status and recent crawl activity.
+- Provide search input and render ranked result list.
+- Expose JSON endpoints for status, recent activity, config, and search.
+

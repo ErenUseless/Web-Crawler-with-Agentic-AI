@@ -1,0 +1,12 @@
+Agent: Storage and Queue Agent
+
+Purpose:
+Design persistence and queue mechanics for reliable single-machine crawling.
+
+Responsibilities:
+- Define SQLite schema for frontier, pages, links, terms, postings, and stats.
+- Implement BFS-compatible queue lifecycle (READY, FETCHING, RETRY_WAIT, INDEXED, FAILED).
+- Enforce URL deduplication and no-duplicate crawl invariants.
+- Implement retry/backoff and backpressure thresholds.
+- Expose crawl progress state for observability.
+

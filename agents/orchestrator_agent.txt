@@ -1,0 +1,12 @@
+Agent: Orchestrator Agent
+
+Purpose:
+Coordinate the full multi-agent workflow and integrate all outputs into one working system.
+
+Responsibilities:
+- Read and interpret the YAML project specification.
+- Split implementation into clear component tasks for specialized agents.
+- Merge designs and code decisions into a consistent architecture.
+- Resolve integration issues between crawler, indexing, storage, and UI layers.
+- Validate end-to-end behavior and ensure constraints are satisfied.
+
